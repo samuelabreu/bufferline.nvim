@@ -659,6 +659,7 @@ local function get_defaults()
     show_tab_indicators = true,
     show_duplicate_prefix = true,
     duplicates_across_groups = true,
+    duplicated_text = "(duplicated)",
     enforce_regular_tabs = false,
     always_show_bufferline = true,
     auto_toggle_bufferline = true,

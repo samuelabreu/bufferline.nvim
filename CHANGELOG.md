@@ -1,5 +1,14 @@
 # Changelog
 
+## [4.9.2](https://github.com/samuelabreu/bufferline.nvim/compare/v4.9.1...v4.9.2) (2025-01-14)
+
+
+### Features
+
+* **tabpages:** `duplicated_text` option to set (duplicated) label on tab title
+
+# Changelog
+
 ## [4.9.1](https://github.com/akinsho/bufferline.nvim/compare/v4.9.0...v4.9.1) (2025-01-14)
 
 
